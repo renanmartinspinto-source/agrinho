@@ -1,1 +1,2 @@
-# agrinho
+O Agrinho é um programa educativo brasileiro, desenvolvido em parceria entre cooperativas, sindicatos rurais e instituições de ensino, voltado para crianças do ensino fundamental. Seu foco principal é a educação cidadã, ensinando valores como responsabilidade, ética, sustentabilidade, respeito ao meio ambiente e promoção da qualidade de vida.
+Além disso, o programa incentiva a participação social, ajudando os alunos a compreenderem o papel da agricultura e do desenvolvimento sustentável em suas comunidades.
